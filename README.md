@@ -25,6 +25,8 @@ Save the video you're watching, or just its audio, plus the slides and documents
 [![Firefox Add-ons](https://img.shields.io/amo/v/offloader?style=flat-square&label=Firefox%20Add-ons&logo=firefoxbrowser&logoColor=white&color=0a0a0a)](https://addons.mozilla.org/firefox/addon/offloader/)
 [![Release](https://img.shields.io/github/v/release/naelserin1/offloader?style=flat-square&label=release&color=0a0a0a)](https://github.com/naelserin1/offloader/releases/latest)
 [![Tests](https://img.shields.io/github/actions/workflow/status/naelserin1/offloader/ci.yml?branch=main&style=flat-square&label=tests)](https://github.com/naelserin1/offloader/actions)
+[![Firefox users](https://img.shields.io/amo/users/offloader?style=flat-square&label=Firefox%20users&color=0a0a0a)](https://addons.mozilla.org/firefox/addon/offloader/)
+[![Downloads](https://img.shields.io/github/downloads/naelserin1/offloader/total?style=flat-square&label=downloads&color=0a0a0a)](https://github.com/naelserin1/offloader/releases)
 
 - Detects HLS, DASH and direct video by watching the page and its network traffic, never altering it
 - A native helper in Python drives **yt-dlp** and **ffmpeg**: quality, audio-only, audio language, download queue
@@ -45,6 +47,7 @@ Select a word and read its translation inside its own sentence, without switchin
 
 [![Release](https://img.shields.io/github/v/release/naelserin1/transword?style=flat-square&label=release&color=0a0a0a)](https://github.com/naelserin1/transword/releases/latest)
 [![Website](https://img.shields.io/badge/website-transword--app.vercel.app-0a0a0a?style=flat-square)](https://transword-app.vercel.app)
+[![Downloads](https://img.shields.io/github/downloads/naelserin1/transword/total?style=flat-square&label=downloads&color=0a0a0a)](https://github.com/naelserin1/transword/releases)
 
 - Translates the **whole sentence** and shows how that one word was rendered there, not a dictionary guess
 - Explains **101 hacking terms** (payload, reverse shell, privilege escalation…) in plain Spanish
